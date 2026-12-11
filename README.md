@@ -1,3 +1,10 @@
+> **This is a fork of [groue/GRDB.swift](https://github.com/groue/GRDB.swift) by Gwendal Roué, released under the MIT license.**
+> Only `Package.swift` is changed, to build GRDB against
+> [SQLCipher.swift](https://github.com/sqlcipher/SQLCipher.swift). It is maintained for Firstward;
+> use the upstream repository for anything else. The original README follows.
+
+---
+
 <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/groue/GRDB.swift/master/GRDB~dark.png">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/groue/GRDB.swift/master/GRDB.png">
